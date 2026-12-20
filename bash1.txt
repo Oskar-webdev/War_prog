@@ -1,0 +1,53 @@
+Zmienne
+  x=10
+  imie="Ala"
+  echo $x
+  echo "Cześć, $imie!"
+  
+Obliczenia
+  a=5
+  b=3
+  echo $((a + b))
+  echo $((a * b))
+  
+Sprawdzanie daty
+  data=$(date)
+  echo "Aktualna data to: $data"
+  
+Liczenie plików w katalogu
+  ile=$(ls | wc -l)
+  echo "Liczba plików: $ile"
+
+If Else
+  if [ warunek ]; then
+      polecenia
+  elif [ inny_warunek ]; then
+      polecenia
+  else
+      polecenia
+  fi
+    Przykłady
+    if [ -f plik.txt ]; then
+      echo "Plik istnieje"
+    else
+      echo "Brak pliku"
+    fi
+--------------------------------------
+    if [ $a -lt $b ]; then
+      echo "a < b"
+    fi
+-------------------------------------
+    if [ "$imie" = "Ala" ]; then
+      echo "Cześć!"
+    fi
+--------------------------------------
+
+Pobieranie danych
+  -p "tekst"	wypisuje komunikat przed pobraniem danych
+  -r	uniemożliwia interpretowanie backslashy jako znaków specjalnych
+  -s	ukrywa wpisywany tekst (przydatne np. do haseł)
+
+  read -p "Podaj login: " login
+  read -s -p "Podaj hasło: " haslo
+  echo
+  echo "Podano login: $login"
