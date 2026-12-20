@@ -38,4 +38,13 @@ Pętle
     for i in {0..10..2}; do
         echo "$i"
     done
+    
+  Typowa:
+  
+    for((i=1;i<=x;i++)); do
+	    read -p "Podaj liczbę: " a
+	      ((suma=suma+a))
+    done
+
+    
 
