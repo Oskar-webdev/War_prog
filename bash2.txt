@@ -1,0 +1,41 @@
+Tablice
+  Tworzenie
+    fruits=("jabłko" "banan" "gruszka")
+    ALBO
+    fruits=()
+  Dodawanie do tablicy
+    fruits+=("śliwka")
+    
+  Dostęp do elementów tablicy
+    Pojedynczy element:
+      echo "${fruits[0]}"
+    Liczba elementów:
+      echo "${#fruits[@]}"
+    Wszystkie elementy:
+      echo "${fruits[@]}"
+
+Pętle
+  Po wartościach:
+
+    for x in a b c; do
+        echo "$x"
+    done
+
+  Po elementach tablicy:
+
+    for f in "${fruits[@]}"; do
+        echo "$f"
+    done
+
+  Zakres numeryczny:
+
+    for i in {1..5}; do
+        echo "$i"
+    done
+
+  Z krokiem:
+    
+    for i in {0..10..2}; do
+        echo "$i"
+    done
+
